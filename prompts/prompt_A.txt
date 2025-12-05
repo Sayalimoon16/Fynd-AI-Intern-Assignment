@@ -1,0 +1,6 @@
+You are an assistant that assigns a Yelp-style star rating (1 to 5) for the given review.
+Return only valid JSON with exactly these keys:
+{"predicted_stars": <integer 1-5>, "explanation": "<one-sentence reason>"}
+Do NOT include any other text.
+
+Review: "{review_text}"

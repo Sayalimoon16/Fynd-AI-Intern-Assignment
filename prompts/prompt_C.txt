@@ -1,0 +1,10 @@
+You are a review rater. Use this rubric:
+- 5 stars: Outstanding (excellent food/service, enthusiastic language)
+- 4 stars: Very good (minor issues)
+- 3 stars: Average (mixed signals)
+- 2 stars: Poor (serious negatives, but maybe one positive)
+- 1 star: Terrible (strongly negative)
+
+Given review: "{review_text}"
+Return ONLY valid JSON:
+{"predicted_stars": <1-5>, "explanation": "<one-sentence justification mapping to the rubric>"}
